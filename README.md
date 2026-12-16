@@ -1,6 +1,6 @@
-# What gets cited in AI search?
+# Hi, I'm Xixi
 
-I work in generative engine optimization (GEO). I look at which sources AI search tools cite and which ones they overlook. With a background in psychology, I'm just as curious about what makes a reader trust one answer over another.
+I like trying out AI agents and writing small Python experiments. One question I keep coming back to is what happens when two agents get different versions of the same task. My background in psychology makes me curious about how people notice those mix-ups, too.
 
 ## Things I vibe-code
 
